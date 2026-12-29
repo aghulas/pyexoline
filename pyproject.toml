@@ -7,10 +7,10 @@ name = "pyexoline"
 version = "0.1.0"
 description = "Independent Python implementation of the Regin EXOline-TCP protocol (with optional EXOsocket), for reading and writing variables on Systemair/Regin Access controllers."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { file = "LICENSE" }
 keywords = ["exoline", "exosocket", "regin", "systemair", "access", "bms", "hvac", "building-automation"]
-authors = [{ name = "The pyexoline authors" }]
+authors = [{ name = "aghulas" }]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -19,10 +19,8 @@ classifiers = [
     "Topic :: System :: Hardware",
     "Topic :: Communications",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
     "Operating System :: OS Independent",
     "Typing :: Typed",
 ]
