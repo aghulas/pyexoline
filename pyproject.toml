@@ -43,8 +43,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://example.invalid/pyexoline"
-Source = "https://example.invalid/pyexoline"
+Homepage = "https://github.com/aghulas/pyexoline"
+Source = "https://github.com/aghulas/pyexoline"
+Issues = "https://github.com/aghulas/pyexoline/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pyexoline"]
