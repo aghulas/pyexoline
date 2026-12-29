@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Private site data must NEVER enter this repository:
+# address tables (phonebook-derived), name->index maps, captures, backups.
+*.pcapng
+*.pcap
+adresses-fil-*.json
+exosocket_index*.json
+phonebook.json
+backup*.json

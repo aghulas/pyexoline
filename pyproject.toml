@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyexoline"
+version = "0.1.0"
+description = "Independent Python implementation of the Regin EXOline-TCP protocol (with optional EXOsocket), for reading and writing variables on Systemair/Regin Access controllers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+keywords = ["exoline", "exosocket", "regin", "systemair", "access", "bms", "hvac", "building-automation"]
+authors = [{ name = "The pyexoline authors" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Home Automation",
+    "Topic :: System :: Hardware",
+    "Topic :: Communications",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# EXOsocket (WebSocket, port 80) is an optional, separable channel. The EXOline-TCP
+# core has no third-party dependency (standard-library asyncio sockets only).
+exosocket = [
+    "websockets>=14.0",
+    "cryptography>=42.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "websockets>=14.0",
+    "cryptography>=42.0",
+]
+
+[project.urls]
+Homepage = "https://example.invalid/pyexoline"
+Source = "https://example.invalid/pyexoline"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pyexoline"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
